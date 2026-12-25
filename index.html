@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CamPlus Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for CamPlus (formerly CampusOS), an independent and unofficial student utility for IUST." />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --surface-alt: #eef0f8;
+      --text: #101116;
+      --muted: #4b5563;
+      --accent: #4031b7;
+      --accent-soft: rgba(64, 49, 183, 0.10);
+      --border: rgba(16, 17, 22, 0.12);
+      --warn-bg: #fff7ed;
+      --warn-border: #fdba74;
+      --warn-text: #7c2d12;
+      --code-bg: rgba(16, 17, 22, 0.06);
+      --radius: 16px;
+      --shadow: 0 6px 24px rgba(16, 17, 22, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101116;
+        --surface: #171a24;
+        --surface-alt: #1f2330;
+        --text: #f8f6ee;
+        --muted: #b7becd;
+        --accent: #bdb9ff;
+        --accent-soft: rgba(189, 185, 255, 0.14);
+        --border: rgba(248, 246, 238, 0.14);
+        --warn-bg: rgba(154, 52, 18, 0.22);
+        --warn-border: rgba(251, 146, 60, 0.45);
+        --warn-text: #fed7aa;
+        --code-bg: rgba(248, 246, 238, 0.09);
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: calc(var(--radius) + 4px);
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: #101116;
+      color: #f8f6ee;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .brand-mark span {
+      color: #bdb9ff;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 4vw, 2.3rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    .meta-item strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .callout {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      font-size: 0.94rem;
+    }
+
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 22px;
+    }
+
+    nav.toc h2 {
+      margin: 0 0 10px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 4px 20px;
+      font-size: 0.92rem;
+    }
+
+    nav.toc a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    nav.toc a:hover,
+    nav.toc a:focus-visible {
+      text-decoration: underline;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      word-break: break-word;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .pill {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .pill strong {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--accent);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.91rem;
+      min-width: 560px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 600;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 12px;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 11pt;
+      }
+      header, section, nav.toc {
+        box-shadow: none;
+        border: 1px solid #cccccc;
+        break-inside: avoid;
+      }
+      nav.toc {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">C<span>+</span></span>
+        <span>CamPlus · Privacy Policy</span>
+      </div>
+      <h1>Privacy Policy for CamPlus</h1>
+      <p class="subtitle">
+        Formerly <strong>CampusOS</strong> (Android package <code>com.campusos.campusos</code>) · K.44b development candidate (not yet distributed)
+      </p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <strong>Developer</strong>
+          Ifham Mukhtar (Independent Student Developer)
+        </div>
+        <div class="meta-item">
+          <strong>Privacy &amp; Support Contact</strong>
+          <a href="mailto:iffhammukhtar75@gmail.com">iffhammukhtar75@gmail.com</a>
+        </div>
+        <div class="meta-item">
+          <strong>Effective / Last Updated</strong>
+          25 December 2026
+        </div>
+        <div class="meta-item">
+          <strong>Ads &amp; Paid Features</strong>
+          None (free to use in this release)
+        </div>
+      </div>
+      <p class="subtitle">This notice reflects the K.44b source and its reminder/privacy corrections. The earlier signed beta 25 (build 26) predates those corrections. A new signed candidate and physical-device checks remain pending.</p>
+      <div class="callout" role="note">
+        <strong>Independence Notice:</strong> CamPlus is an <strong>independent, unofficial student project</strong>. It is <strong>not</strong> an official application of the Islamic University of Science &amp; Technology (IUST), and is not affiliated with, sponsored by, or endorsed by IUST.
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#local-storage">Information Kept Locally on Your Device</a></li>
+        <li><a href="#isolation">Account Isolation &amp; Switching</a></li>
+        <li><a href="#portal">University Authentication &amp; Portal Sessions</a></li>
+        <li><a href="#auto-refresh">Automatic Refresh &amp; Pause Controls</a></li>
+        <li><a href="#lectures">Lecture Acknowledgement Presets &amp; Manual Submission</a></li>
+        <li><a href="#mlkit">On-Device OCR &amp; Google ML Kit Diagnostics</a></li>
+        <li><a href="#weather">Optional Campus Weather (MET Norway)</a></li>
+        <li><a href="#updates-feedback">Update Checks &amp; Manual Feedback</a></li>
+        <li><a href="#permissions">Permissions &amp; Components</a></li>
+        <li><a href="#third-parties">Third-Party Services Summary</a></li>
+        <li><a href="#exports">Files, Exports, Backups &amp; Sharing</a></li>
+        <li><a href="#security">Security &amp; Known Limitations</a></li>
+        <li><a href="#retention">Data Retention &amp; Deletion</a></li>
+        <li><a href="#pending">Pending Authorization Items</a></li>
+        <li><a href="#policy-hosting">Privacy Policy Website</a></li>
+        <li><a href="#children-changes">Children's Privacy &amp; Policy Updates</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section id="summary">
+        <h2>1. Summary</h2>
+        <p>
+          CamPlus is <strong>free to use</strong> in this development candidate with <strong>no ads, no subscriptions, no in-app purchases, and no developer-operated backend server</strong>. Your academic records, timetables, tasks, exams, notes, and study files are stored <strong>locally on your device</strong>. You can use core planning features offline without connecting a university account.
+        </p>
+        <p>
+          CamPlus does not sell, rent, or trade personal data, and includes no advertising SDKs, advertising trackers, or billing libraries. The Google ML Kit SDK may send diagnostic and usage telemetry as described below.
+        </p>
+        <div class="summary-strip">
+          <div class="pill"><strong>No Backend Server</strong>Academic records remain in device-local storage.</div>
+          <div class="pill"><strong>No Ads or Billing</strong>Free access; zero ad or purchase SDKs.</div>
+          <div class="pill"><strong>No GPS Permission</strong>Optional weather uses fixed campus coordinates only.</div>
+          <div class="pill"><strong>On-Device OCR</strong>Images and extracted text stay local (ML Kit sends diagnostics).</div>
+        </div>
+      </section>
+
+      <section id="local-storage">
+        <h2>2. Information Kept Locally on Your Device</h2>
+        <p>
+          Android cloud Auto Backup is disabled (<code>android:allowBackup="false"</code>). Device-to-device transfer behavior may vary by Android version and manufacturer; manual exports may still be saved to a destination you choose. Local data is separated per workspace: either the standalone guest workspace (<code>device</code>) or a linked IUST registration number.
+        </p>
+        <ul>
+          <li><strong>Encrypted Local Workspace Storage</strong> (Android Keystore-backed <code>FlutterSecureStorage</code>, <code>resetOnError: false</code>): cached university profile, enrolled courses, attendance snapshot, semester result archive, weekly timetable, study tasks, exams and syllabus plan, personal calendar events, saved university session calendar archive, notice library (read/bookmark state), Study Vault note metadata, lecture acknowledgement drafts (<code>campusos.lecture_ack_drafts.v1</code>), user-imported lecture history (<code>campusos.lecture_history_imported.v1</code>), Quick Acknowledge presets (<code>campusos.lecture_quick_presets.v1</code>), and a one-time legacy workspace binding marker (<code>campusos.personal_workspace.legacy_owner.v1</code>).</li>
+          <li><strong>Standard App Preferences</strong> (<code>SharedPreferences</code>): appearance/theme, mountain landscape and living animation toggles, optional Campus weather toggle, automatic attendance refresh toggle, haptic settings, attendance goal, class lead time, reminder toggles, setup state, offline attendance visibility flag, cached MET Norway forecast and throttle timestamps (when enabled), direct-build GitHub update opt-in and last-check timestamp (when configured), and a generic reminder queue storing <strong>only</strong> category labels (<code>tasks</code>, <code>classes</code>, <code>attendance</code>, <code>exams</code>, <code>calendar</code>, <code>lectures</code>) and timestamps.</li>
+          <li><strong>Study Vault &amp; Document Studio Files:</strong> User-selected attachments (PDF, JPG, PNG, TXT, DOCX, PPTX, XLSX; max 25 MB per file, 300 MB total) are copied into app-private storage (<code>study_vault_attachments/</code>). These copies rely on Android's OS app sandbox and device encryption rather than an additional per-file app-level encryption key. Document Studio and scanners use temporary cache directories (<code>studio_work/</code>, <code>studio_camera/</code>) cleared when the session closes.</li>
+          <li><strong>In-Memory Only:</strong> Manual frame-timing performance samples in <strong>App updates</strong> stay in memory until cleared or the app exits. Raw HTML/TSV pasted during lecture history import is scrubbed and discarded immediately on confirmation or sheet close.</li>
+          <li><strong>Local Reminder Notifications:</strong> Native alarms contain only generic category labels and timestamps — never course names, task titles, exam subjects, grades, attendance percentages, or account IDs. Notifications use <code>VISIBILITY_PRIVATE</code> and cover <code>tasks</code>, <code>classes</code>, <code>attendance</code>, <code>exams</code>, <code>calendar</code>, and <code>lectures</code>.</li>
+        </ul>
+      </section>
+
+      <section id="isolation">
+        <h2>3. Account Isolation &amp; Switching</h2>
+        <ul>
+          <li>Guest planning (<code>device</code>) and each linked registration number use distinct storage keys (<code>&lt;base&gt;.workspace.&lt;registrationNumber&gt;</code> for non-legacy owners).</li>
+          <li>CamPlus never merges, guesses, or copies records between accounts, and fails closed if the active workspace identity is unavailable.</li>
+          <li>If the portal session is cleared or the active account changes while viewing the in-app official lecture portal, CamPlus immediately detaches the WebView, clears cookies, local storage, and cache, navigates to <code>about:blank</code>, and closes the viewer.</li>
+        </ul>
+      </section>
+
+      <section id="portal">
+        <h2>4. University Authentication &amp; Portal Sessions</h2>
+        <ul>
+          <li>Connecting an IUST account is <strong>optional</strong>. Authentication occurs directly on the official IUST portal (<code>https://studentservice.iust.ac.in</code>) inside an embedded Android WebView.</li>
+          <li>Your password is entered directly on the official university website inside the embedded WebView and transmitted to that website for authentication. The WebView may retain and send session cookies to the official portal. CamPlus does not save your password or session cookies in its academic records or send them to a developer-operated server.</li>
+          <li>The active session is used for read-only profile and attendance requests from <code>studentservice.iust.ac.in</code>.</li>
+          <li>Public university notices are fetched from <code>https://iust.ac.in</code> over HTTPS without cookies, credentials, or account identifiers.</li>
+          <li>External portal services and outside links open in your browser or other apps, governed by their own privacy policies. IUST handles portal requests under its own policies and terms.</li>
+        </ul>
+      </section>
+
+      <section id="auto-refresh">
+        <h2>5. Automatic Refresh &amp; Pause Controls</h2>
+        <ul>
+          <li><strong>Foreground Only:</strong> When a portal session is linked (or a cold start verifies a previously cached attendance snapshot) and automatic refresh is enabled, CamPlus refreshes attendance <strong>only while the app is open</strong> on allowlisted app screens (Home, Attendance, Timetable, Tasks, More, Academic Studio, Attendance Planner, Study Vault, Settings, Reminders, Student Profile, Academic Calendar, Courses Centre).</li>
+          <li><strong>Default &amp; Pause Control:</strong> Automatic refresh is <strong>enabled by default</strong> and can be paused/disabled at any time in <strong>Settings → App behaviour → Automatic attendance refresh</strong>. Manual refresh remains available.</li>
+          <li><strong>Safeguards:</strong> Refresh pauses when the app is backgrounded or detached, stops immediately when interactive portal or import routes open, honors a <strong>15-minute freshness window</strong> for linked accounts, and enforces a <strong>5-minute minimum delay</strong> between attempts. There is <strong>no background polling</strong> when the app is closed.</li>
+        </ul>
+      </section>
+
+      <section id="lectures">
+        <h2>6. Lecture Acknowledgement Presets, Local Import &amp; Manual Submission</h2>
+        <ul>
+          <li><strong>Live API Status (Pending):</strong> Programmatic live lecture history reading (<code>/Services/ls-view-lecture-plan</code>) and programmatic submission (<code>/Services/ls-acknowledge-lecture-plan</code>) remain <strong>disabled</strong> (<code>LecturePortalAuthorization.liveIntegrationAuthorized = false</code>) pending written IUST authorization and portal compatibility verification.</li>
+          <li><strong>User-Controlled Local Import:</strong> You may paste an official HTML table or TSV text copied from the View Lecture Plan page. Parsing runs strictly on-device. Raw HTML, scripts, styles, hidden/password inputs, ASP.NET ViewState/EventValidation fields, anti-forgery tokens, session IDs, and cookies are scrubbed and discarded immediately. Only validated structured topic fields and <code>https://</code> links are stored locally in encrypted workspace-scoped storage. Only your personal <code>Ack</code> checkbox (<code>cphMain_grdViewTopics_chkAcknowledgedBy_*</code>) or explicit personal TSV tokens determine status; peer counts (<code>Ack(others)</code>) are informational only, and ambiguous cells remain <code>unknown</code>.</li>
+          <li><strong>Quick Acknowledge Presets:</strong> Built-in starter formats (<em>Regular Lecture</em>, <em>Practical Session</em>, <em>Assignment Discussion</em>) and custom formats are stored encrypted per workspace (max 50 presets / 64 KB). Presets never preselect delivery status or ratings by default.</li>
+          <li><strong>Scoped Styling:</strong> On Android, CamPlus applies optional dark/light CSS strictly on the exact canonical HTTPS URL <code>https://studentservice.iust.ac.in/Services/ls-acknowledge-lecture-plan</code> (never on login or CAPTCHA pages). Select <strong>Original portal look</strong> in the More menu to restore the default portal appearance.</li>
+          <li><strong>Manual Submission Only:</strong> Tapping <strong>Apply Format</strong> inside Quick Acknowledge runs a fixed locally controlled script <strong>only on your deliberate tap</strong> (never automatically on load) on the exact canonical acknowledgement route. It fills only explicitly configured permitted fields (<code>cphMain_rdYes</code>/<code>cphMain_RdNo</code>, <code>cphMain_txtDuration</code>, <code>cphMain_ddlRating</code>, <code>cphMain_txtComments</code>). It <strong>never</strong> modifies session, course, or topic selections, passwords, cookies, hidden fields, or CSRF tokens; refuses to run on login/CAPTCHA pages; and <strong>never clicks Submit or calls <code>.submit()</code></strong>. You must review and submit manually on IUST. Manual per-field copy and <strong>Open in browser</strong> remain available.</li>
+        </ul>
+      </section>
+
+      <section id="mlkit">
+        <h2>7. On-Device OCR &amp; Google ML Kit Diagnostics</h2>
+        <p>
+          CamPlus uses <strong>Google ML Kit Text Recognition</strong> (<code>com.google.mlkit:text-recognition:16.0.1</code>, bundled Latin model) to scan timetables, academic calendars, results, and documents <strong>on your device</strong>.
+        </p>
+        <ul>
+          <li><strong>Document Contents Stay Local:</strong> Images, camera captures, PDF pages, and extracted text are processed locally and are <strong>not</strong> uploaded by ML Kit or CamPlus.</li>
+          <li><strong>Diagnostic &amp; Usage Telemetry:</strong> According to Google's official disclosure documentation for current SDK versions, the ML Kit SDK (with <code>com.google.android.datatransport</code> backend/runtime <code>2.3.3</code> / <code>2.2.6</code>) may automatically send <strong>HTTPS-encrypted</strong> diagnostic and usage analytics data to Google, including:
+            <ul>
+              <li>Device information (manufacturer, model, OS version/build, ML hardware accelerators)</li>
+              <li>Application information (package name <code>com.campusos.campusos</code>, app version)</li>
+              <li>Per-installation identifier (not intended to uniquely identify a user or physical device)</li>
+              <li>Performance and operational metrics (latency, image format/resolution, input/output dimensions, feature versions, event types, error codes)</li>
+            </ul>
+          </li>
+          <li><strong>Google as service provider:</strong> Diagnostic and usage data is sent to Google. Consult Google’s ML Kit documentation and applicable terms for its handling of that data. This is distinct from CamPlus sharing academic records.</li>
+          <li><strong>Official Docs:</strong> <a href="https://developers.google.com/ml-kit/terms" rel="noopener noreferrer">Google ML Kit Terms</a> · <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener noreferrer">Google ML Kit Android Data Disclosure</a></li>
+        </ul>
+      </section>
+
+      <section id="weather">
+        <h2>8. Optional Campus Weather (MET Norway)</h2>
+        <p>
+          <strong>Off by default.</strong> If you enable <strong>Campus weather (IUST)</strong> in <strong>Settings → App behaviour</strong> (when Mountain landscape is enabled), CamPlus sends a foreground-only HTTPS request to <strong>MET Norway Locationforecast 2.0 <code>compact</code></strong>:
+        </p>
+        <p><code>https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=33.9256&amp;lon=75.0184</code></p>
+        <ul>
+          <li><strong>No GPS or Device Location:</strong> These are <strong>fixed campus coordinates</strong> for IUST Awantipora (truncated to 4 decimal places). CamPlus requests no location permission and sends no student records, cookies, or account IDs.</li>
+          <li><strong>Caching &amp; Pacing:</strong> At most once every <strong>3 hours</strong> (plus 0–15 minutes randomized jitter), honoring longer server <code>Expires</code> headers, <code>If-Modified-Since</code> (<code>304 Not Modified</code>), and failure backoff up to 12 hours. Cached locally in <code>SharedPreferences</code> and labeled as forecasts, never live observations.</li>
+          <li><strong>Network Metadata:</strong> MET Norway receives standard HTTPS metadata including your <strong>IP address</strong>, timestamp, and the identifying <code>User-Agent</code> header (<code>CampusOS/1.0 (iffhammukhtar75@gmail.com)</code>, retaining the legacy internal name).</li>
+          <li><strong>Attribution &amp; Terms:</strong> Weather forecast data is provided by <strong>MET Norway</strong> under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a> (<a href="https://docs.api.met.no/doc/TermsOfService" rel="noopener noreferrer">Terms of Service</a> · <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation" rel="noopener noreferrer">Locationforecast 2.0 Documentation</a>).</li>
+        </ul>
+      </section>
+
+      <section id="updates-feedback">
+        <h2>9. Update Checks &amp; Manual Feedback</h2>
+        <ul>
+          <li><strong>GitHub Update Checks (Direct Builds Only):</strong> Only active in direct-distribution builds compiled with <code>CAMPUSOS_UPDATE_REPOSITORY</code>. When enabled (opt-in) or triggered manually, CamPlus contacts <code>api.github.com</code> for public release metadata (<code>User-Agent: CampusOS-Android</code>), exposing normal network metadata (such as IP address) with no student records, cookies, or account IDs. Google Play builds are intended to omit <code>CAMPUSOS_UPDATE_REPOSITORY</code>, disabling GitHub update checks.</li>
+          <li><strong>Manual Feedback Only:</strong> <em>Report a problem</em> and <em>Beta feedback</em> only copy a local text template to your clipboard — nothing is sent automatically. If you email <a href="mailto:iffhammukhtar75@gmail.com">iffhammukhtar75@gmail.com</a>, your email address and message are processed by your email provider and the developer's email provider. Use sample data only and omit passwords, registration numbers, student records, or session cookies.</li>
+        </ul>
+      </section>
+
+      <section id="permissions">
+        <h2>10. Permissions &amp; App Components</h2>
+        <h3>Declared in <code>AndroidManifest.xml</code></h3>
+        <ul>
+          <li><code>android.permission.INTERNET</code> — Used for optional IUST portal access, public IUST notices, optional MET Norway weather, direct-build GitHub update checks, and ML Kit SDK diagnostic transport.</li>
+          <li><code>android.permission.POST_NOTIFICATIONS</code> — Requested at runtime on Android 13+ only if you enable <strong>Device reminders</strong>.</li>
+          <li><code>android.permission.RECEIVE_BOOT_COMPLETED</code> — Reschedules generic local reminders after reboot, app update, or time/timezone changes via <code>StudyReminderReceiver</code>.</li>
+        </ul>
+        <h3>Added by Dependencies (Merged Release Manifest)</h3>
+        <ul>
+          <li><code>android.permission.ACCESS_NETWORK_STATE</code> — Added by <code>com.google.android.datatransport:transport-backend-cct:2.3.3</code>.</li>
+          <li><code>com.campusos.campusos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> — Signature-level internal permission added by AndroidX Core (<code>androidx.core:core:1.17.0</code>).</li>
+        </ul>
+        <h3>Permissions Not Requested</h3>
+        <p>
+          CamPlus does <strong>not</strong> request location, camera runtime, microphone, contacts, Android OS calendar, or broad external storage permissions. Camera capture and file picking/saving use Android system intents and non-exported <code>FileProvider</code> authorities (<code>com.campusos.campusos.studiocamera</code>, <code>com.campusos.campusos.studyvault</code>) with temporary URI grants.
+        </p>
+      </section>
+
+      <section id="third-parties">
+        <h2>11. Third-Party Services Summary</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Service / Provider</th>
+                <th>Purpose</th>
+                <th>Trigger</th>
+                <th>Data / Metadata Transmitted</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>IUST</strong><br /><code>studentservice.iust.ac.in</code>, <code>iust.ac.in</code></td>
+                <td>Optional portal login, read-only profile/attendance sync, manual lecture portal viewer, public notices</td>
+                <td>Opt-in login, foreground refresh, manual portal/notice access</td>
+                <td>Credentials entered directly on IUST (WebView), WebView cookies, IP/timestamp; public notices send no cookies or IDs</td>
+              </tr>
+              <tr>
+                <td><strong>Google ML Kit &amp; DataTransport</strong><br /><code>text-recognition:16.0.1</code></td>
+                <td>On-device Latin text recognition (OCR)</td>
+                <td>User runs timetable, calendar, result, or document scan</td>
+                <td>HTTPS-encrypted diagnostics, app/device info, per-installation ID, error codes (no document images or extracted text)</td>
+              </tr>
+              <tr>
+                <td><strong>MET Norway</strong><br /><code>api.met.no</code></td>
+                <td>Optional campus weather forecast (CC BY 4.0)</td>
+                <td>Opt-in (off by default); foreground, ≥3h + jitter</td>
+                <td>Fixed campus coordinates (<code>33.9256, 75.0184</code>), IP, timestamp, <code>User-Agent: CampusOS/1.0 (iffhammukhtar75@gmail.com)</code></td>
+              </tr>
+              <tr>
+                <td><strong>GitHub</strong><br /><code>api.github.com</code></td>
+                <td>Public release checks (direct builds only; omitted from Play builds)</td>
+                <td>Opt-in daily or manual check</td>
+                <td>Public repo request, IP, <code>User-Agent: CampusOS-Android</code> (no student data/cookies)</td>
+              </tr>
+              <tr>
+                <td><strong>Android OS / External Apps / Email</strong></td>
+                <td>Camera capture, document picker, cloud storage, browser handoff, voluntary feedback emails</td>
+                <td>Explicit user action</td>
+                <td>Selected files, exported JSON/PDFs, external URLs, or emailed feedback under respective providers' policies</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="exports">
+        <h2>12. Files, Exports, Backups &amp; Sharing</h2>
+        <ul>
+          <li>User-initiated <strong>Export local records (JSON)</strong> (<code>campusos-local-export-v1</code>) and <strong>Create planning backup</strong> (<code>campusos-planning-backup-v1</code>) save <strong>plain-text / unencrypted JSON</strong> to the destination you select.</li>
+          <li><strong>Excluded from JSON exports &amp; backups:</strong> lecture acknowledgement drafts, imported lecture history, Quick Acknowledge presets, university calendar histories, Study Vault attachment files, passwords, and session cookies.</li>
+          <li>Exported PDFs and images from Document Studio may retain metadata or selectable OCR text layers. Review every file before sharing.</li>
+          <li>Cloud file providers (e.g., Google Drive) handle saved exports and selected originals under their own privacy policies.</li>
+        </ul>
+      </section>
+
+      <section id="security">
+        <h2>13. Security &amp; Known Limitations</h2>
+        <ul>
+          <li>The app disables cleartext HTTP through its Android manifest (<code>android:usesCleartextTraffic="false"</code>) and uses HTTPS for its configured network services. External apps and websites follow their own practices. No security measure provides an absolute guarantee.</li>
+          <li>Android Auto Backup is disabled (<code>android:allowBackup="false"</code>).</li>
+          <li>On <strong>Android 13+ (API 33+)</strong>, Recents app-switcher screenshots are disabled (<code>setRecentsScreenshotEnabled(false)</code>). On <strong>Android 7–12 (API 24–32)</strong>, Recents previews are not currently suppressed (<code>FLAG_SECURE</code> is not applied).</li>
+          <li>Study Vault attachments rely on Android's private app sandbox rather than a separate per-file encryption key.</li>
+        </ul>
+      </section>
+
+      <section id="retention">
+        <h2>14. Data Retention &amp; Deletion</h2>
+        <p>CamPlus does not create developer-hosted user accounts, so there is no remote CamPlus account to delete.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Retention</th>
+                <th>How to Delete</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Active workspace planning records (tasks, timetable, exams, syllabus, calendar, notices, lecture drafts, imported lecture history, Quick Acknowledge presets, Vault notes &amp; private files)</td>
+                <td>Until deleted or uninstalled</td>
+                <td><strong>Home → Settings → Data &amp; Privacy → Delete planning records</strong></td>
+              </tr>
+              <tr>
+                <td>Cached offline attendance snapshot</td>
+                <td>Until cleared, replaced, or account mismatch</td>
+                <td><strong>Data &amp; Privacy → Remove saved attendance copy</strong></td>
+              </tr>
+              <tr>
+                <td>Saved local semester results</td>
+                <td>Until deleted or uninstalled</td>
+                <td><strong>Data &amp; Privacy → Delete saved semester results</strong></td>
+              </tr>
+              <tr>
+                <td>Embedded portal session &amp; WebView cookies</td>
+                <td>Until cleared or expired</td>
+                <td><strong>Data &amp; Privacy → Manage or clear portal connection</strong> (does not log out other devices)</td>
+              </tr>
+              <tr>
+                <td>All local workspaces, preferences, weather cache &amp; Vault files</td>
+                <td>Until cleared or uninstalled</td>
+                <td><strong>Android Settings → Apps → CamPlus → Storage → Clear all data</strong>, or uninstall (irreversible)</td>
+              </tr>
+              <tr>
+                <td>Exported files &amp; emailed feedback</td>
+                <td>User-controlled / while handling request</td>
+                <td>Delete exported files manually; email <a href="mailto:iffhammukhtar75@gmail.com">iffhammukhtar75@gmail.com</a> to delete emailed feedback</td>
+              </tr>
+              <tr>
+                <td>ML Kit telemetry / Official IUST records</td>
+                <td>Per Google / IUST policies</td>
+                <td>Managed by Google and IUST respectively; deleting CamPlus data never changes official IUST records</td>
+              </tr>
+              <tr>
+                <td>MET Norway and GitHub network metadata / hosting logs</td>
+                <td>According to the respective provider’s practices; CamPlus does not control provider retention</td>
+                <td>Contact the relevant provider for information or requests. Local app deletion does not necessarily delete provider logs.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="pending">
+        <h2>15. Pending Authorization &amp; Pre-Publication Items</h2>
+        <p>The following items are <strong>explicitly pending</strong> and are not claimed as authorized or complete:</p>
+        <ul>
+          <li>Written IUST authorization and verified integration contract for live lecture history reading (<code>/Services/ls-view-lecture-plan</code>) and programmatic submission (<code>/Services/ls-acknowledge-lecture-plan</code>) — currently disabled (<code>LecturePortalAuthorization.liveIntegrationAuthorized = false</code>).</li>
+          <li>Official written IUST authorization record for third-party portal access (not present in the project repository).</li>
+          <li>Confirmation of the final public HTTPS policy URL and alignment with the app before distribution. The policy itself does not grant permission to use university services.</li>
+        </ul>
+      </section>
+
+      <section id="policy-hosting">
+        <h2>16. Privacy Policy Website</h2>
+        <p>When this static privacy policy is hosted with GitHub Pages, GitHub logs and stores visitor IP addresses for security purposes. The page itself contains no developer-added scripts, tracking pixels, forms or analytics. External links and voluntary email messages are handled by their respective providers. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages data collection information</a>.</p>
+      </section>
+
+      <section id="children-changes">
+        <h2>17. Children's Privacy &amp; Policy Updates</h2>
+        <p>
+          CamPlus is intended for university and higher-education students and is <strong>not directed at children under 13</strong>.
+        </p>
+        <p>
+          We may update this Privacy Policy as features, dependencies, or legal requirements change. Material updates will be reflected by updating the <strong>Effective / Last Updated</strong> date above and the corresponding in-app and Play Store disclosures.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>CamPlus (formerly CampusOS) · Developed by Ifham Mukhtar · Support: <a href="mailto:iffhammukhtar75@gmail.com">iffhammukhtar75@gmail.com</a></p>
+      <p>Independent, unofficial student project — not affiliated with or endorsed by IUST.</p>
+    </footer>
+  </div>
+</body>
+</html>
