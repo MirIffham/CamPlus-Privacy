@@ -320,7 +320,7 @@
       </div>
       <h1>Privacy Policy for CamPlus</h1>
       <p class="subtitle">
-        Formerly <strong>CampusOS</strong> (Android package <code>com.campusos.campusos</code>) · 1.0.0-beta.26 (build 27) development candidate (not yet distributed)
+        Formerly <strong>CampusOS</strong> (Android package <code>com.campusos.campusos</code>) · Version <code>1.0.0-beta.30 (31)</code> (signed offline-first direct beta release)
       </p>
       <div class="meta-grid">
         <div class="meta-item">
@@ -333,14 +333,14 @@
         </div>
         <div class="meta-item">
           <strong>Effective / Last Updated</strong>
-          25 December 2026
+          25 December 2026 (revised 31 December 2026)
         </div>
         <div class="meta-item">
           <strong>Ads &amp; Paid Features</strong>
           None (free to use in this release)
         </div>
       </div>
-      <p class="subtitle">This notice reflects the signed Beta 26 candidate (build 27), including the reminder and privacy corrections. K.45 physical-device checks have passed (developer-confirmed). University authorization, true 16 KB runtime verification and final distribution clearance remain pending.</p>
+      <p class="subtitle">This notice reflects <strong><code>1.0.0-beta.30 (31)</code></strong>, the current verified <strong>offline-first</strong> direct beta release (<code>LecturePortalAuthorization.liveIntegrationAuthorized = false</code>; <code>CamPlusCloudConfig.liveIntegrationAuthorized = false</code>). Core planning features store data locally on your device, while optional network features — official IUST portal access, public notices, optional weather, direct-build update checks, and Google ML Kit SDK diagnostic telemetry — operate only as described below. CamPlus cloud Spaces sharing, binary file uploads, public signup, and automated email features are <strong>disabled</strong> in this release. An isolated, synthetic-only staging backend exists separately for internal developer testing, but Beta 30 users cannot create CamPlus cloud accounts or synchronize their academic records with it. The proposed closed online pilot (administrator-provisioned, metadata-only, up to 10 consenting adult students) remains <strong>inactive</strong> pending institutional guidance, privacy review, and outstanding authentication security clearance.</p>
       <div class="callout" role="note">
         <strong>Independence Notice:</strong> CamPlus is an <strong>independent, unofficial student project</strong>. It is <strong>not</strong> an official application of the Islamic University of Science &amp; Technology (IUST), and is not affiliated with, sponsored by, or endorsed by IUST.
       </div>
@@ -373,7 +373,7 @@
       <section id="summary">
         <h2>1. Summary</h2>
         <p>
-          CamPlus is <strong>free to use</strong> in this development candidate with <strong>no ads, no subscriptions, no in-app purchases, and no developer-operated backend server</strong>. Your academic records, timetables, tasks, exams, notes, and study files are stored <strong>locally on your device</strong>. You can use core planning features offline without connecting a university account.
+          CamPlus is <strong>free to use</strong> in version <code>1.0.0-beta.30 (31)</code> as an <strong>offline-first</strong> app with <strong>no ads, no subscriptions, no in-app purchases, and no active CamPlus cloud sharing backend in this public release</strong> (<code>CamPlusCloudConfig.liveIntegrationAuthorized = false</code>; <code>LecturePortalAuthorization.liveIntegrationAuthorized = false</code>). Your academic records, timetables, tasks, exams, notes, and study files are stored <strong>locally on your device</strong>, and core planning works offline without connecting a university account. Separate optional network features in this release are limited to user-initiated official IUST portal access, public notice fetching, optional Campus weather (MET Norway), opt-in direct-build update checks (GitHub), and automatic Google ML Kit SDK diagnostic telemetry as detailed below. An isolated synthetic-only staging environment exists for internal testing only; Beta 30 users cannot create CamPlus cloud accounts or sync records with it.
         </p>
         <p>
           CamPlus does not sell, rent, or trade personal data, and includes no advertising SDKs, advertising trackers, or billing libraries. The Google ML Kit SDK may send diagnostic and usage telemetry as described below.
@@ -392,7 +392,7 @@
           Android cloud Auto Backup is disabled (<code>android:allowBackup="false"</code>). Device-to-device transfer behavior may vary by Android version and manufacturer; manual exports may still be saved to a destination you choose. Local data is separated per workspace: either the standalone guest workspace (<code>device</code>) or a linked IUST registration number.
         </p>
         <ul>
-          <li><strong>Encrypted Local Workspace Storage</strong> (Android Keystore-backed <code>FlutterSecureStorage</code>, <code>resetOnError: false</code>): cached university profile, enrolled courses, attendance snapshot, semester result archive, weekly timetable, study tasks, exams and syllabus plan, personal calendar events, saved university session calendar archive, notice library (read/bookmark state), Study Vault note metadata, lecture acknowledgement drafts (<code>campusos.lecture_ack_drafts.v1</code>), user-imported lecture history (<code>campusos.lecture_history_imported.v1</code>), Quick Acknowledge presets (<code>campusos.lecture_quick_presets.v1</code>), and a one-time legacy workspace binding marker (<code>campusos.personal_workspace.legacy_owner.v1</code>).</li>
+          <li><strong>Encrypted Local Workspace Storage</strong> (Android Keystore-backed <code>FlutterSecureStorage</code>, <code>resetOnError: false</code>): cached university profile, enrolled courses, attendance snapshot, semester result archive, weekly timetable, study tasks, exams and syllabus plan, personal calendar events, saved university session calendar archive, notice library (read/bookmark state), Study Vault note metadata, lecture acknowledgement drafts (<code>campusos.lecture_ack_drafts.v1</code>), user-imported lecture history (<code>campusos.lecture_history_imported.v1</code>), Quick Acknowledge presets (<code>campusos.lecture_quick_presets.v1</code>), optional academic profile (<code>campusos.academic_profile.v1</code>, workspace-scoped directory IDs, admission batch, optional semester/section — never transmitted online), and a one-time legacy workspace binding marker (<code>campusos.personal_workspace.legacy_owner.v1</code>).</li>
           <li><strong>Standard App Preferences</strong> (<code>SharedPreferences</code>): appearance/theme, mountain landscape and living animation toggles, optional Campus weather toggle, automatic attendance refresh toggle, haptic settings, attendance goal, class lead time, reminder toggles, setup state, offline attendance visibility flag, cached MET Norway forecast and throttle timestamps (when enabled), direct-build GitHub update opt-in and last-check timestamp (when configured), and a generic reminder queue storing <strong>only</strong> category labels (<code>tasks</code>, <code>classes</code>, <code>attendance</code>, <code>exams</code>, <code>calendar</code>, <code>lectures</code>) and timestamps.</li>
           <li><strong>Study Vault &amp; Document Studio Files:</strong> User-selected attachments (PDF, JPG, PNG, TXT, DOCX, PPTX, XLSX; max 25 MB per file, 300 MB total) are copied into app-private storage (<code>study_vault_attachments/</code>). These copies rely on Android's OS app sandbox and device encryption rather than an additional per-file app-level encryption key. Document Studio and scanners use temporary cache directories (<code>studio_work/</code>, <code>studio_camera/</code>) cleared when the session closes.</li>
           <li><strong>In-Memory Only:</strong> Manual frame-timing performance samples in <strong>App updates</strong> stay in memory until cleared or the app exits. Raw HTML/TSV pasted during lecture history import is scrubbed and discarded immediately on confirmation or sheet close.</li>
@@ -583,7 +583,7 @@
             </thead>
             <tbody>
               <tr>
-                <td>Active workspace planning records (tasks, timetable, exams, syllabus, calendar, notices, lecture drafts, imported lecture history, Quick Acknowledge presets, Vault notes &amp; private files)</td>
+                <td>Active workspace planning records (tasks, timetable, exams, syllabus, calendar, notices, optional academic profile, lecture drafts, imported lecture history, Quick Acknowledge presets, Vault notes &amp; private files)</td>
                 <td>Until deleted or uninstalled</td>
                 <td><strong>Home → Settings → Data &amp; Privacy → Delete planning records</strong></td>
               </tr>
@@ -601,6 +601,11 @@
                 <td>Embedded portal session &amp; WebView cookies</td>
                 <td>Until cleared or expired</td>
                 <td><strong>Data &amp; Privacy → Manage or clear portal connection</strong> (does not log out other devices)</td>
+              </tr>
+              <tr>
+                <td>Remote CamPlus cloud accounts</td>
+                <td>Unavailable in public release <code>1.0.0-beta.30 (31)</code></td>
+                <td>Remote CamPlus cloud account creation and deletion are unavailable in the current public release. An isolated staging environment is used strictly for synthetic developer testing; no real student cloud accounts are active in it.</td>
               </tr>
               <tr>
                 <td>All local workspaces, preferences, weather cache &amp; Vault files</td>
@@ -632,8 +637,9 @@
         <p>The following items are <strong>explicitly pending</strong> and are not claimed as authorized or complete:</p>
         <ul>
           <li>Written IUST authorization and verified integration contract for live lecture history reading (<code>/Services/ls-view-lecture-plan</code>) and programmatic submission (<code>/Services/ls-acknowledge-lecture-plan</code>) — currently disabled (<code>LecturePortalAuthorization.liveIntegrationAuthorized = false</code>).</li>
+          <li>CamPlus Spaces cloud backend features remain disabled (<code>CamPlusCloudConfig.liveIntegrationAuthorized = false</code>, public signup off, binary uploads disabled) pending written IUST guidance, privacy review, and outstanding authentication security clearance.</li>
           <li>Official written IUST authorization record for third-party portal access (not present in the project repository).</li>
-          <li>Confirmation of the final public HTTPS policy URL and alignment with the app before distribution. The policy itself does not grant permission to use university services.</li>
+          <li>This privacy policy describes data practices only and does not itself grant permission to use university services.</li>
         </ul>
       </section>
 
